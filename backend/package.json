@@ -1,0 +1,15 @@
+﻿{
+  "name": "calculadora-openshift",
+  "version": "1.0.0",
+  "description": "Calculadora (Node.js) con API + frontend en Express para OpenShift",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "postinstall": "echo \"No build step\""
+  },
+  "license": "MIT",
+  "dependencies": {
+    "cors": "2.8.5",
+    "express": "4.19.2"
+  }
+}
