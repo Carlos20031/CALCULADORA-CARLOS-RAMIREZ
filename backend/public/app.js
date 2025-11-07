@@ -1,4 +1,5 @@
-﻿const API_BASE = "http://localhost:3000";
+const API_BASE = "";
+
 
 const $a = document.getElementById("a");
 const $b = document.getElementById("b");
